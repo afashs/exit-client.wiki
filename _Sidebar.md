@@ -1,4 +1,4 @@
-./  * [Home](./Home)
+  * [Home](./Home)
   * [exitGiftShop docs](./exitGiftShop-docs)
 
 
