@@ -4,8 +4,6 @@
   <ul>
     <li><a href="https://github.com/codestates/exitGiftShop-client/wiki/210315-Scrum">210315-Scrum</a></li>
     <li><a href="https://github.com/codestates/exitGiftShop-client/wiki/210315-Scrum">210315-Scrum</a></li>
-    <li><a href="https://github.com/codestates/exitGiftShop-client/wiki/210315-Scrum">210315-Scrum</a></li>
-    <li><a href="https://github.com/codestates/exitGiftShop-client/wiki/210315-Scrum">210315-Scrum</a></li>
   </ul>
 </details>
 
@@ -19,11 +17,11 @@
 <details>
   <summary> :call_me_hand: <b>Ground Rule</b> </summary>
   <ul>
-    <li> <a href="https://github.com/codestates/exitGiftShop-client/wiki">
+    <li> <a href="https://github.com/codestates/exitGiftShop-client/wiki/Commit-Convention">
            :classical_building: <b> Commit Convention </b>
          </a>
     </li>
-    <li> <a href="https://github.com/codestates/exitGiftShop-client/wiki">
+    <li> <a href="https://github.com/codestates/exitGiftShop-client/wiki/Github-Rule">
            ⛹️‍♀️<b> Github Rule </b>
          </a>
     </li>
