@@ -6,7 +6,9 @@
   },
   "rules": {
     "exclude": [
-      "Home.md"
+      "111.md",
+      "exitGiftShop-docs.md",
+      "test.md"
     ],
     "order": [
       "Home.md"
