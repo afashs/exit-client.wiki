@@ -1,2 +1,6 @@
 
-# CodeStates 그룹프로젝트 4조 exitGiftShop 위키 입니다
+# CodeStates First Project
+
+## exitGiftShop
+
+위키입니다
