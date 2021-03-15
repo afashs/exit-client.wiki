@@ -6,6 +6,7 @@
 
 > :warning: PUSH는 `feature_*_#issue_number` 브랜치로만 할 수 있습니다.
 > 브랜치 이름은 `lower_snake_case`를 사용합니다. 예) `feature_*_#issue_number`
+
 > 왜? `origin 의 브랜치 명이 feature 라는 점을 리마인드/ 체크합니다`
 > 기능개발 단계에서 `dev` 브랜치에 직접 push 하지 않도록 합니다
 
