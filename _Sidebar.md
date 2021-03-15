@@ -12,19 +12,18 @@
 <details>
   <summary>:mag: <b>기술 공유</b></summary>
   <ul>
-    <li><a href="https://github.com/connect-foundation/2019-16/wiki/week2-기술공유">week2 기술공유</a></li>
-    <li><a href="https://github.com/connect-foundation/2019-16/wiki/브랜치-전략">week3 기술공유</a></li>
+    <li><a href="https://github.com/codestates/exitGiftShop-client/wiki/Schema-tools(Aquery-Tool-vs-Dbdiagram)">Schema-tools(Aquery-Tool-vs-Dbdiagram)</a></li>
   </ul>
 </details>
 
 <details>
   <summary> :call_me_hand: <b>Ground Rule</b> </summary>
   <ul>
-    <li> <a href="https://github.com/codestates/exitGiftShop-client/wiki/Commit-Convention">
+    <li> <a href="https://github.com/codestates/exitGiftShop-client/wiki">
            :classical_building: <b> Commit Convention </b>
          </a>
     </li>
-    <li> <a href="https://github.com/codestates/exitGiftShop-client/wiki/Github-Rule">
+    <li> <a href="https://github.com/codestates/exitGiftShop-client/wiki">
            ⛹️‍♀️<b> Github Rule </b>
          </a>
     </li>
