@@ -4,7 +4,8 @@
 
 - [frontend kanban](https://github.com/codestates/exitGiftShop-client/projects/1)
 - [backend kanban](https://github.com/codestates/exitGiftShop-server/projects/1)
-- taskcard template
+
+### taskcard template
 ```md
  🍉 task sample
 
