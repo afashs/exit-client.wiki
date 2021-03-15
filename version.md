@@ -4,6 +4,13 @@
 
 - node: 14.16.0
 - npm: 7.6.3
+- 서버 관련 linux shell: bash (default)
+
+## port
+
+client : 3000
+server : 4000
+database : 8000
 
 ## os
 
