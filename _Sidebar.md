@@ -3,7 +3,7 @@
   <summary>:spiral_calendar: <b>Daily Scrum</b></summary>
   <ul>
     <li><a href="https://github.com/codestates/exitGiftShop-client/wiki/210315-Scrum">210315-Scrum</a></li>
-    <li><a href="https://github.com/codestates/exitGiftShop-client/wiki/210315-Scrum">210315-Scrum</a></li>
+    <li><a href="https://github.com/codestates/exitGiftShop-client/wiki/210316-Scrum">210316-Scrum</a></li>
   </ul>
 </details>
 
@@ -35,8 +35,7 @@
 <details>
   <summary>🙄 <b> 고민 내용 </b></summary>
   <ul>
-<li><a href="https://github.com/codestates/exitGiftShop-client/wiki"> 라이브러리는 무엇을 사용해야 할까?</a></li>
-<li><a href="https://github.com/codestates/exitGiftShop-client/wiki"> 풀페이지 스크롤페이지 기법을 react 에서 사용하려면?</a></li>
+    <li><a href="https://github.com/codestates/exitGiftShop-client/wiki/Schema-tools(Aquery-Tool-vs-Dbdiagram)">Schema-tools(Aquery-Tool-vs-Dbdiagram)</a></li>
   </ul>
 </details>
 
