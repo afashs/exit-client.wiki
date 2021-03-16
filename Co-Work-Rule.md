@@ -24,9 +24,9 @@
 
 ## 2. meeting
 
-- stand up meeting
+- stand up meeting 10:00AM
   - 코딩을 시작하기 전 하루의 목표와 서로의 컨디션을 점검합니다.
-- stand down meeting
+- stand down meeting 10:00PM
   - 목표의 달성여부, 이슈를 쉐어링 하고, 소감을 공유합니다.
 
 ## 3. 명세서
