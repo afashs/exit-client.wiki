@@ -3,7 +3,7 @@
   <summary>:spiral_calendar: <b>Daily Scrum</b></summary>
   <ul>
     <li><a href="https://github.com/codestates/exitGiftShop-client/wiki/210315-Scrum">210315-Scrum</a></li>
-    <li><a href="https://github.com/codestates/exitGiftShop-client/wiki/210315-Scrum">210315-Scrum</a></li>
+    <li><a href="https://github.com/codestates/exitGiftShop-client/wiki/210316-Scrum">210316-Scrum</a></li>
   </ul>
 </details>
 
