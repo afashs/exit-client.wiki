@@ -9,13 +9,6 @@
 </details>
 
 <details>
-  <summary>:mag: <b>기술 공유</b></summary>
-  <ul>
-    <li><a href="https://github.com/codestates/exitGiftShop-client/wiki/Schema-tools(Aquery-Tool-vs-Dbdiagram)">Schema-tools(Aquery-Tool-vs-Dbdiagram)</a></li>
-  </ul>
-</details>
-
-<details>
   <summary> :call_me_hand: <b>Ground Rule</b> </summary>
   <ul>
     <li> <a href="https://github.com/codestates/exitGiftShop-client/wiki/Commit-Convention">
@@ -52,6 +45,8 @@
 
 [:hammer_and_wrench: <b>System Architecture</b>](https://github.com/codestates/exitGiftShop-client/wiki/System-Architecture)
 
-[:package: <b>Database</b>](https://github.com/codestates/exitGiftShop-client/wiki)
+[:package: <b>Feature List</b>](https://github.com/codestates/exitGiftShop-client/wiki/Feature-List)
 
 [🌈 <b>Feature Work Flow</b>](https://github.com/codestates/exitGiftShop-client/wiki/Work-Flow)
+
+[:mag: <b>Wire Frame</b>](https://github.com/codestates/exitGiftShop-client/wiki/Wire-Frame)
