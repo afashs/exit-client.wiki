@@ -48,4 +48,6 @@
 
 [:package: <b>Feature List</b>](https://github.com/codestates/exitGiftShop-client/wiki/Feature-List)
 
+[🗄 <b>Database Scheme</b>](https://github.com/codestates/exitGiftShop-client/wiki/Database-Scheme)
+
 [:hammer_and_wrench: <b>System Architecture</b>](https://github.com/codestates/exitGiftShop-client/wiki/System-Architecture)
