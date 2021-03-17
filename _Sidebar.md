@@ -42,11 +42,10 @@
   </ul>
 </details>
 
-
-[:hammer_and_wrench: <b>System Architecture</b>](https://github.com/codestates/exitGiftShop-client/wiki/System-Architecture)
-
-[:package: <b>Feature List</b>](https://github.com/codestates/exitGiftShop-client/wiki/Feature-List)
+[:mag: <b>Wire Frame</b>](https://github.com/codestates/exitGiftShop-client/wiki/Wire-Frame)
 
 [🌈 <b>Feature Work Flow</b>](https://github.com/codestates/exitGiftShop-client/wiki/Work-Flow)
 
-[:mag: <b>Wire Frame</b>](https://github.com/codestates/exitGiftShop-client/wiki/Wire-Frame)
+[:package: <b>Feature List</b>](https://github.com/codestates/exitGiftShop-client/wiki/Feature-List)
+
+[:hammer_and_wrench: <b>System Architecture</b>](https://github.com/codestates/exitGiftShop-client/wiki/System-Architecture)
