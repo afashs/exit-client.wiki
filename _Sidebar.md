@@ -51,3 +51,5 @@
 [🗄 <b>Database Scheme</b>](https://github.com/codestates/exitGiftShop-client/wiki/Database-Scheme)
 
 [:hammer_and_wrench: <b>System Architecture</b>](https://github.com/codestates/exitGiftShop-client/wiki/System-Architecture)
+
+[📘 <b>Api Docs</b>](https://back.exitgift.shop:4000/docs/)
