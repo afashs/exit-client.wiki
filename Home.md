@@ -38,9 +38,9 @@
 
 ### 기술 스택
 
-| Front-End        | Back-End  | Deploy       | Docs & Teample  | Etc      |
-| ---------------- | --------- | ------------ | --------------- | -------- |
-| `React`          | `Express` | `S3`         | `GitHub_Project`| `Gabia`  |
-| `Sequlize`       | `mariaDB` | `EC2`        | `GitHub_Wiki`   | `OAuth`  |
-|                  | `Dbeaver` | `RDS`        | `Swagger`       |          |
-|                  | `Dbeaver` | `Route53`    | `Slack`         |          |
+| Front-End        | Back-End    | Deploy       | Docs & Teample  | Etc      |
+| ---------------- | ----------- | ------------ | --------------- | -------- |
+| `React`          | `Express`   | `S3`         | `GitHub_Project`| `Gabia`  |
+| `Sequlize`       | `mariaDB`   | `EC2`        | `GitHub_Wiki`   | `OAuth`  |
+|                  | `Dbeaver`   | `RDS`        | `Swagger`       |          |
+|                  | `Sequelize` | `Route53`    | `Slack`         |          |
