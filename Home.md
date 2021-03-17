@@ -16,7 +16,7 @@
 ### [📖 Wiki](https://github.com/codestates/exitGiftShop-client/wiki)
 
 
-### [🌈 Feature Work Flow](https://github.com/codestates/exitGiftShop-client/wiki/Work-Flow)
+### [🌈  Feature Work Flow](https://github.com/codestates/exitGiftShop-client/wiki/Work-Flow)
 
 
 ### [:hammer_and_wrench: System Architecture](https://github.com/codestates/exitGiftShop-client/wiki/System-Architecture)
