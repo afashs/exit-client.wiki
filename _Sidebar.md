@@ -50,8 +50,8 @@
 </details>
 
 
-[:hammer_and_wrench: <b>Architecture</b>](https://github.com/codestates/exitGiftShop-client/wiki)
+[:hammer_and_wrench: <b> System Architecture</b>](https://github.com/codestates/exitGiftShop-client/wiki/System-Architecture)
 
 [:package: <b>Database</b>](https://github.com/codestates/exitGiftShop-client/wiki)
 
-[🌈<b>브랜치 전략</b>](https://github.com/codestates/exitGiftShop-client/wiki)
+[🌈<b>Feature Work Flow</b>](https://github.com/codestates/exitGiftShop-client/wiki/Work-Flow)
