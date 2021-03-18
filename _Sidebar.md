@@ -5,6 +5,7 @@
     <li><a href="https://github.com/codestates/exitGiftShop-client/wiki/210315-Scrum">210315-Scrum</a></li>
     <li><a href="https://github.com/codestates/exitGiftShop-client/wiki/210316-Scrum">210316-Scrum</a></li>
     <li><a href="https://github.com/codestates/exitGiftShop-client/wiki/210317-Scrum">210317-Scrum</a></li>
+    <li><a href="https://github.com/codestates/exitGiftShop-client/wiki/210318-Scrum">210318-Scrum</a></li>
   </ul>
 </details>
 
@@ -30,6 +31,7 @@
   <summary>🙄 <b> 고민 내용 </b></summary>
   <ul>
     <li><a href="https://github.com/codestates/exitGiftShop-client/wiki/Schema-tools(Aquery-Tool-vs-Dbdiagram)">Schema-tools(Aquery-Tool-vs-Dbdiagram)</a></li>
+    <li><a href="https://github.com/codestates/exitGiftShop-client/wiki/MariaDB-vs-MySQL">MariaDB-vs-MySQL</a></li>
   </ul>
 </details>
 
