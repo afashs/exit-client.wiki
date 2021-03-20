@@ -34,6 +34,7 @@
     <li><a href="https://github.com/codestates/exitGiftShop-client/wiki/Schema-tools(Aquery-Tool-vs-Dbdiagram)">Schema-tools(Aquery-Tool-vs-Dbdiagram)</a></li>
     <li><a href="https://github.com/codestates/exitGiftShop-client/wiki/MariaDB-vs-MySQL">MariaDB-vs-MySQL</a></li>
     <li><a href="https://github.com/codestates/exitGiftShop-client/wiki/why-uuid">uuid를 사용해야하는 이유</a></li>
+    <li><a href="https://github.com/codestates/exitGiftShop-client/wiki/Client-Directory">클라이언트 구조는 어떻게 짤까?</a></li>
   </ul>
 </details>
 
