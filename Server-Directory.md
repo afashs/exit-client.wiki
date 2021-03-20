@@ -35,7 +35,6 @@
 │   ├── paddle.js
 │   ├── puzzle.js
 │   └── user.js
-├── package-lock.json
 ├── package.json
 ├── public
 │   ├── docs
