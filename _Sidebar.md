@@ -7,6 +7,8 @@
     <li><a href="https://github.com/codestates/exitGiftShop-client/wiki/210317-Scrum">210317-Scrum</a></li>
     <li><a href="https://github.com/codestates/exitGiftShop-client/wiki/210318-Scrum">210318-Scrum</a></li>
     <li><a href="https://github.com/codestates/exitGiftShop-client/wiki/210319-Scrum">210319-Scrum</a></li>
+    <li><a href="https://github.com/codestates/exitGiftShop-client/wiki/210322-Scrum">210322-Scrum</a></li>
+    <li><a href="https://github.com/codestates/exitGiftShop-client/wiki/210323-Scrum">210323Scrum</a></li>
   </ul>
 </details>
 
