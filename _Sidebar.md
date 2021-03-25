@@ -10,6 +10,7 @@
     <li><a href="https://github.com/codestates/exitGiftShop-client/wiki/210322-Scrum">210322-Scrum</a></li>
     <li><a href="https://github.com/codestates/exitGiftShop-client/wiki/210323-Scrum">210323-Scrum</a></li>
     <li><a href="https://github.com/codestates/exitGiftShop-client/wiki/210324-Scrum">210324-Scrum</a></li>
+    <li><a href="https://github.com/codestates/exitGiftShop-client/wiki/210325-Scrum">210325-Scrum</a></li>
   </ul>
 </details>
 
