@@ -45,13 +45,16 @@
 </details>
 
 
-<!-- <details>
+<details>
   <summary>:telescope: <b>회고</b></summary>
   <ul>
     <code>팀 회고입니다.</code>
-    <li><a href="https://github.com/codestates/exitGiftShop-client/wiki">2주 스프린트 회고</a></li>
+    <li><a href="https://github.com/codestates/exitGiftShop-client/issues/88">구남규</a></li>
+    <li><a href="https://github.com/codestates/exitGiftShop-client/issues/87">이상현</a></li>
+    <li><a href="https://github.com/codestates/exitGiftShop-client/issues/86">서정욱</a></li>
+    <li><a href="https://github.com/codestates/exitGiftShop-client/issues/85">이상원</a></li>
   </ul>
-</details> -->
+</details>
 
 [:mag: <b>Wire Frame</b>](https://github.com/codestates/exitGiftShop-client/wiki/Wire-Frame)
 
